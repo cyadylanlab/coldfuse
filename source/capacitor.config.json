@@ -1,0 +1,7 @@
+{
+  "appId": "com.yourname.coldfuse",
+  "appName": "Cold Fuse",
+  "webDir": "www",
+  "backgroundColor": "#05080bff",
+  "ios": { "contentInset": "never", "scrollEnabled": false, "allowsLinkPreview": false }
+}

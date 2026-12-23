@@ -1,0 +1,6 @@
+// Web app extras: offline play and a one-tap way onto the home screen. Then the game itself.
+if ('serviceWorker' in navigator && location.protocol === 'https:' || location.hostname === '127.0.0.1') addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+const alone = matchMedia('(display-mode: standalone),(display-mode: fullscreen)').matches || navigator.standalone, ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1;
+if (!alone) { const b = document.createElement('button'); b.id = 'inst'; b.textContent = 'Put it on your home screen'; b.style.cssText = 'flex:1 1 100%;min-height:44px;font-size:16px;color:var(--sil);text-shadow:0 1px 0 #000,0 0 6px #000;text-decoration:underline;text-underline-offset:4px'; let ask = null; const add = () => document.querySelector('#title .btns').append(b);
+  if (ios) { add(); b.onclick = () => { b.textContent = 'Tap the Share button, then Add to Home Screen'; b.style.textDecoration = 'none'; }; } else addEventListener('beforeinstallprompt', e => { e.preventDefault(); ask = e; add(); }); if (!ios) b.onclick = async () => { ask?.prompt(); const r = await ask?.userChoice; if (r?.outcome === 'accepted') b.remove(); }; addEventListener('appinstalled', () => b.remove()); }
+import('./game.js');
