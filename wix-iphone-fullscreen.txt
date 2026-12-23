@@ -1,0 +1,21 @@
+<script>
+// Lets Cold Fuse fill an iPhone screen without leaving this page
+(function () {
+  var home = 'https://cyadylanlab.github.io', was = null;
+  addEventListener('message', function (e) {
+    var ask = e.data && e.data.coldfuse; if (!ask || e.origin !== home) return;
+    var f = [].slice.call(document.querySelectorAll('iframe')).filter(function (i) { return i.contentWindow === e.source; })[0]; if (!f) return;
+    if (ask === 'hello') e.source.postMessage({ coldfuse: 'ready', url: location.href.split(/[?#]/)[0] }, home);
+    if (ask === 'big' && was === null) {
+      was = f.getAttribute('style') || '';
+      f.style.cssText = was + ';position:fixed!important;left:0!important;top:0!important;width:100vw!important;height:100vh!important;height:100dvh!important;max-width:none!important;max-height:none!important;margin:0!important;padding:0!important;border:0!important;z-index:2147483647!important;background:#0b0f13!important';
+      if (f.showPopover) { f.setAttribute('popover', 'manual'); f.showPopover(); }
+      document.documentElement.style.overflow = 'hidden';
+    }
+    if (ask === 'small' && was !== null) {
+      if (f.hidePopover && f.hasAttribute('popover')) { f.hidePopover(); f.removeAttribute('popover'); }
+      f.setAttribute('style', was); was = null; document.documentElement.style.overflow = '';
+    }
+  });
+})();
+</script>

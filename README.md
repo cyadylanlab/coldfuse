@@ -30,6 +30,7 @@ It runs in the browser with nothing to install, and it keeps working offline aft
 
 - The files at the top level are the finished game, ready to host anywhere.
 - `source/` holds the readable code. Run `npm install` and `npm run build` inside it, then copy everything from `source/web/` to the top level.
+- `source/WIX-SETUP.md` covers embedding it in a Wix page.
 - `source/IPHONE-APP.md` explains how to turn it into an iPhone app.
 
 The game collects no data. Progress is saved only on the device.

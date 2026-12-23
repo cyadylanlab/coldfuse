@@ -1,0 +1,30 @@
+{
+  "name": "cold-fuse",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "ios": "npm run build && node ios.mjs && npx cap open ios",
+    "sync": "npm run build && npx cap sync ios"
+  },
+  "dependencies": {
+    "@capacitor/core": "^8.7.2",
+    "@capacitor/haptics": "^8.0.3",
+    "@capacitor/ios": "^8.7.2",
+    "@fontsource/dela-gothic-one": "^5.3.1",
+    "@fontsource/dotgothic16": "^5.3.2",
+    "@fontsource/familjen-grotesk": "^5.3.1",
+    "@fontsource/michroma": "^5.3.1",
+    "@fontsource/saira-condensed": "^5.3.1",
+    "@fontsource/saira-semi-condensed": "^5.3.1",
+    "@fontsource/saira-stencil-one": "^5.3.1",
+    "@fontsource/sarpanch": "^5.3.1",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^8.7.2",
+    "esbuild": "^0.28.2"
+  }
+}

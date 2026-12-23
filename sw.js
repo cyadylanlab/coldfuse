@@ -1,5 +1,5 @@
 // Keeps a full copy of the game on the phone so it opens offline. A new upload replaces it the next time the game is opened.
-const V = 'cold-fuse-f10aca1f61', FILES = ["./","apple-touch-icon.png","font-text-500.woff2","font-text-600.woff2","font-text-700.woff2","font-title.woff2","game.js","icon-192.png","icon-512.png","icon-mask.png","index.html","manifest.webmanifest"];
+const V = 'cold-fuse-205fe2f7ed', FILES = ["./","apple-touch-icon.png","boot.js","cover-tall.webp","cover-wide.webp","font-text-500.woff2","font-text-600.woff2","font-text-700.woff2","font-title.woff2","game.js","icon-192.png","icon-512.png","icon-mask.png","index.html","manifest.webmanifest"];
 self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(k => Promise.all(k.filter(n => n.startsWith('cold-fuse-') && n !== V).map(n => caches.delete(n)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => { if (e.request.method !== 'GET' || new URL(e.request.url).origin !== location.origin) return; e.respondWith(caches.open(V).then(c => c.match(e.request, { ignoreSearch: true }).then(r => r || fetch(e.request)))); });
