@@ -27,6 +27,8 @@
     var f = [].slice.call(document.querySelectorAll('iframe')).filter(function (i) { return i.contentWindow === e.source; })[0]; if (!f) return;
     // a phone that still holds the game that used to be here is sent to the town
     if (ask === 'hello' && !e.data.town) { if (!f.getAttribute('data-town')) { f.setAttribute('data-town', '1'); f.src = here + 'town.html'; } return; }
+    // game controllers only reach a framed page that has been given leave to see them, and that is read when the frame loads
+    if (ask === 'hello' && e.data.pad && !f.getAttribute('data-pad')) { f.setAttribute('data-pad', '1'); var al = f.getAttribute('allow') || ''; if (!/gamepad/.test(al)) { f.setAttribute('allow', (al ? al.replace(/;?\s*$/, '; ') : '') + 'gamepad'); f.src = f.src; return; } }
     if (ask === 'hello') tell(e.source, { coldfuse: 'ready', url: location.href.split(/[?#]/)[0], keep: kept() });
     if (ask === 'keep' && e.data.data) { try { var s = JSON.stringify(e.data.data); if (s.length < 1500000) localStorage.setItem(KEY, s); } catch (x) {} }
     if (ask === 'big') on(f);
