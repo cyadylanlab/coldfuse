@@ -1,18 +1,15 @@
-# Putting Cold Fuse on a Wix page
+# Putting the town on a Wix page
 
-1. In the Wix Editor, add **Embed Code > Embed a Site** and use the address where the game is hosted, for example `https://cyadylanlab.github.io/coldfuse/`.
-2. Desktop size: 980 x 600 or larger. Wider and taller is fine.
-3. Mobile size: 320 wide x 540 tall. Wix phone pages are 320 wide, so this fills the screen and still fits between the browser bars.
+1. In the Wix Editor, add **Embed Code > Embed a Site** and use the address where these files are hosted, for example `https://cyadylanlab.github.io/coldfuse/`.
+2. In the mobile editor, make the frame **320 wide and 540 tall or more**.
+3. In **Settings > Custom Code**, add this line to the page with the frame, at the **end of the body**:
 
-What the game does inside a frame:
+   `<script src="https://cyadylanlab.github.io/coldfuse/wix.js"></script>`
 
-- Shows a light cover picture first. The 5 MB game file only loads when someone presses Play.
-- Lets the page scroll while the cover or menu is showing, and holds the page still during play.
-- Pauses when it is scrolled out of view or when the player clicks somewhere else on the page.
-- Picks a picture quality to suit the device and adjusts it during play.
+   Custom Code needs a Wix plan with a connected domain.
 
-## Full screen on iPhone
+## What the line in step 3 does
 
-iPhones do not let a web page put a game in full screen. Without any extra code, the Full screen button opens the game in its own tab there. To keep people on your page, add the code in `wix-iphone-fullscreen.txt` under **Settings > Custom Code**, on the page with the game, at the **end of the body**. Custom Code needs a Wix plan with a connected domain.
+iPhones do not let a framed page fill the screen by itself. With that line on the page, pressing Play makes the town cover the whole phone screen, holds the page behind it still so two thumbs cannot zoom it, and keeps Life mode progress on your site. "Leave the town" in the Menu puts the page back the way it was.
 
-If you host the game somewhere else, change the `home` address in that code.
+Without it, the town still plays inside its frame, and the cover shows a link that opens it in a tab of its own.

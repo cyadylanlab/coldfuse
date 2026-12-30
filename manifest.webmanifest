@@ -1,7 +1,7 @@
 {
- "name": "Cold Fuse",
- "short_name": "Cold Fuse",
- "description": "Bombs, combos and creatures an AI put back together wrong. Ten missions and an endless pit.",
+ "name": "Walkable Shepherdstown",
+ "short_name": "Shepherdstown",
+ "description": "Walk German Street in 3D, drive a tank through town, or start a life in it.",
  "id": "./",
  "start_url": "./",
  "scope": "./",
@@ -10,8 +10,8 @@
   "fullscreen",
   "standalone"
  ],
- "background_color": "#0b0f13",
- "theme_color": "#0b0f13",
+ "background_color": "#0f3d2e",
+ "theme_color": "#0f3d2e",
  "categories": [
   "games"
  ],

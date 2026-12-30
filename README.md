@@ -1,38 +1,26 @@
-# Cold Fuse
+# Walkable Shepherdstown
 
-![Cold Fuse](share.jpg)
+![Shepherdstown](share.jpg)
 
-A bomb action game for phones and computers. An AI has rebuilt every living thing it could reach, and you are the demolition specialist sent to take it apart. Drop charges, set off combos and fight through ten missions, each with its own rule and a new piece of gear, plus an endless survival pit.
+A 3D Shepherdstown, West Virginia, made for phones. Walk German Street, go in the shops, spray paint a wall, drive a tank through town and put it all back, or start Life mode with $14 and work your way up to a house.
 
-It runs in the browser with nothing to install, and it keeps working offline after the first visit.
+This is a fan-made town. The shops, their goods and prices, and the people in them are stand-ins, and no business or school in Shepherdstown made or approved it.
 
-## Add it to your phone
+## Playing it
 
-- iPhone or iPad: open the game in Safari, tap Share, then Add to Home Screen.
-- Android: open it in Chrome, tap the menu, then Add to Home screen.
+- Left pad moves. Push it all the way up to run.
+- Right pad looks and aims. In the tank, a tap on it fires.
+- Everything else is under Menu: map, time of day, weather, the cartoon look, Life mode and the tank.
+- iPhone: tap Share, then Add to Home Screen, for a true full screen.
 
-## The missions
+## Putting it on a Wix page
 
-| Mission | Setting | New gear |
-|---|---|---|
-| 1 Halcyon Maw | A drifting warship | Lightning bombs |
-| 2 Glasshouse Nine | Overgrown gardens | Frost bombs |
-| 3 Cinder Yard | Falling platforms | Goo bombs |
-| 4 White Station | A research hub | Rail lance |
-| 5 Undertow | A plant that floods on a timer | Gravity bombs |
-| 6 Night Freight | Two moving trains | Afterburner |
-| 7 Blackout | A city with the lights out | Lantern drone |
-| 8 The Long Road | A canyon escort | Sentry gun |
-| 9 High Anchor | Islands joined by launch pads | Guard shell |
-| 10 Loom | Where it all started | Overdrive |
+See `WIX-SETUP.md`.
 
-## What is in here
+## Updating it
 
-- The files at the top level are the finished game, ready to host anywhere.
-- `source/` holds the readable code. Run `npm install` and `npm run build` inside it, then copy everything from `source/web/` to the top level.
-- `source/WIX-SETUP.md` covers embedding it in a Wix page.
-- `source/IPHONE-APP.md` explains how to turn it into an iPhone app.
+Upload the new files over the old ones and commit. Phones pick up the change the next time the page is opened and only download the files that changed.
 
-The game collects no data. Progress is saved only on the device.
+The page collects nothing. Progress stays on the phone.
 
-Credits are in `THIRD-PARTY-LICENSES.txt`.
+Credits are in `THIRD-PARTY-LICENSES.txt` and under "Sources and credits" on the start card.
