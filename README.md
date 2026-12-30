@@ -11,6 +11,7 @@ This is a fan-made town. The shops, their goods and prices, and the people in th
 - Left pad moves. Push it all the way up to run.
 - Right pad looks and aims. In the tank, a tap on it fires.
 - Everything else is under Menu: map, time of day, weather, the cartoon look, Life mode and the tank.
+- It starts in a smooth picture and adjusts itself to the phone. A new, fast phone can switch to the detailed one under Menu.
 - iPhone: tap Share, then Add to Home Screen, for a true full screen.
 
 ## Putting it on a Wix page
